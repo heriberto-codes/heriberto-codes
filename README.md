@@ -20,17 +20,17 @@ I'm especially interested in Software Engineering opportunities and collaboratio
 
 ## Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C963%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C966%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-178%20hrs%2028%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-181%20hrs%208%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.27%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.28%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 399.5 kB Used in GitHub's Storage 
+> 📦 399.4 kB Used in GitHub's Storage 
  > 
-> 🏆 255 Contributions in the Year 2026
+> 🏆 260 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -42,8 +42,8 @@ I'm especially interested in Software Engineering opportunities and collaboratio
 
 ```text
 🌞 Morning                792 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
-🌆 Daytime                2934 commits        ███████░░░░░░░░░░░░░░░░░░   28.45 % 
-🌃 Evening                4227 commits        ██████████░░░░░░░░░░░░░░░   40.98 % 
+🌆 Daytime                2934 commits        ███████░░░░░░░░░░░░░░░░░░   28.44 % 
+🌃 Evening                4229 commits        ██████████░░░░░░░░░░░░░░░   40.99 % 
 🌙 Night                  2361 commits        ██████░░░░░░░░░░░░░░░░░░░   22.89 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
@@ -53,9 +53,9 @@ Monday                   1201 commits        ███░░░░░░░░�
 Tuesday                  895 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
 Wednesday                2973 commits        ███████░░░░░░░░░░░░░░░░░░   28.82 % 
 Thursday                 1924 commits        █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
-Friday                   2146 commits        █████░░░░░░░░░░░░░░░░░░░░   20.81 % 
+Friday                   2146 commits        █████░░░░░░░░░░░░░░░░░░░░   20.80 % 
 Saturday                 726 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
-Sunday                   449 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
+Sunday                   451 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
 ```
 
 
@@ -65,44 +65,44 @@ Sunday                   449 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Markdown                 11 hrs 8 mins       ████████████████████░░░░░   81.30 % 
-Python                   1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
-Other                    1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
-JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-Git Config               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Markdown                 10 hrs 46 mins      ██████████████████░░░░░░░   73.94 % 
+Python                   2 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
+Other                    1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
+YAML                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 
 🔥 Editors: 
-Codex Vscode             13 hrs 29 mins      █████████████████████████   98.46 % 
-VS Code                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Codex Vscode             14 hrs 17 mins      █████████████████████████   98.10 % 
+VS Code                  15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 🐱‍💻 Projects: 
-turtle_ai                13 hrs 18 mins      ████████████████████████░   97.05 % 
-hroman_codes             18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Code                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+turtle_ai                14 hrs 10 mins      ████████████████████████░   97.23 % 
+hroman_codes             18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+Code                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 
 💻 Operating System: 
-Mac                      13 hrs 42 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 42 mins (100.0%)
+⏱ AI Coding Time: 14 hrs 34 mins (99.98%)
 
-✍️ 6,506 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 7,108 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,101,173 Input Tokens, 692,244 Output Tokens
+🔤 6,831,287 Input Tokens, 797,692 Output Tokens
 
-💵 $31.70 Estimated AI Cost This Week
+💵 $36.08 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 372 AI Prompts
+🧠 32 AI Sessions, 410 AI Prompts
 
-GPT                      6,580 lines         █████████████████████████   100.00 % 
+GPT                      7,190 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 203 characters per prompt
+📝 Concise Prompter — average 220 characters per prompt
 🔁 Iterative Prompter — average 13 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -110,16 +110,16 @@ GPT                      6,580 lines         ███████████�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               21 repos            ███████████████░░░░░░░░░░   60.00 % 
-HTML                     7 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-CSS                      4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
-Python                   3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+JavaScript               21 repos            ███████████████░░░░░░░░░░   58.33 % 
+HTML                     7 repos             █████░░░░░░░░░░░░░░░░░░░░   19.44 % 
+Python                   4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+CSS                      4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 ```
 
 
 
 
- Last Updated on 07/12/2026 00:33:18 UTC
+ Last Updated on 08/12/2026 06:15:03 UTC
 <!--END_SECTION:waka-->
 
 <!--
