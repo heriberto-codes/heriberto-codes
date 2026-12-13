@@ -20,9 +20,9 @@ I'm especially interested in Software Engineering opportunities and collaboratio
 
 ## Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C973%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C973%20hrs%2045%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-191%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-194%20hrs%2014%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.35%20million%20lines%20of%20code-blue?style=flat)
 
@@ -65,46 +65,46 @@ Sunday                   466 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Markdown                 8 hrs 52 mins       █████████████░░░░░░░░░░░░   50.30 % 
-Python                   5 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   30.30 % 
-Other                    2 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
-YAML                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-HTML                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Markdown                 6 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   39.59 % 
+Other                    5 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   31.11 % 
+Python                   4 hrs 34 mins       ███████░░░░░░░░░░░░░░░░░░   26.08 % 
+YAML                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+HTML                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 
 🔥 Editors: 
-Codex Vscode             16 hrs 55 mins      ████████████████████████░   95.90 % 
-VS Code                  42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+Codex Vscode             16 hrs 59 mins      ████████████████████████░   96.79 % 
+VS Code                  32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 🐱‍💻 Projects: 
-turtle_ai                17 hrs 25 mins      █████████████████████████   98.80 % 
+turtle_ai                17 hrs 20 mins      █████████████████████████   98.80 % 
 fundamentals-of-ai-engine12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 
 💻 Operating System: 
-Mac                      17 hrs 25 mins      █████████████████████████   98.80 % 
+Mac                      17 hrs 20 mins      █████████████████████████   98.80 % 
 Linux                    12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 25 mins (98.81%)
+⏱ AI Coding Time: 17 hrs 20 mins (98.81%)
 
-✍️ 7,413 lines written by AI, 43 lines written by hand (99.42% AI-written)
+✍️ 5,125 lines written by AI, 43 lines written by hand (99.17% AI-written)
 
-🔤 9,729,754 Input Tokens, 1,168,372 Output Tokens
+🔤 9,409,898 Input Tokens, 1,126,113 Output Tokens
 
-💵 $53.41 Estimated AI Cost This Week
+💵 $54.03 Estimated AI Cost This Week
 
-🧠 46 AI Sessions, 506 AI Prompts
+🧠 48 AI Sessions, 477 AI Prompts
 
-GPT                      7,489 lines         █████████████████████████   100.00 % 
+GPT                      5,201 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.42% of written lines came from AI
-📝 Concise Prompter — average 252 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 0.9% of changed lines were hand-edited
+🤖 AI-Driven — 99.17% of written lines came from AI
+📝 Concise Prompter — average 269 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 1.29% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -119,7 +119,7 @@ CSS                      4 repos             ███░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 09:54:35 UTC
+ Last Updated on 13/12/2026 07:43:20 UTC
 <!--END_SECTION:waka-->
 
 <!--
