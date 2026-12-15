@@ -20,9 +20,9 @@ I'm especially interested in Software Engineering opportunities and collaboratio
 
 ## Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C977%20hrs%2018%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C978%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-199%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-201%20hrs%203%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.36%20million%20lines%20of%20code-blue?style=flat)
 
@@ -65,47 +65,47 @@ Sunday                   469 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Markdown                 7 hrs 11 mins       ██████████░░░░░░░░░░░░░░░   39.23 % 
-Other                    6 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   38.13 % 
-Python                   3 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   19.63 % 
-HTML                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-YAML                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Other                    7 hrs 43 mins       ███████████░░░░░░░░░░░░░░   42.67 % 
+Markdown                 6 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   36.33 % 
+Python                   3 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   18.09 % 
+HTML                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
+YAML                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
 
 🔥 Editors: 
-Codex Vscode             17 hrs 44 mins      ████████████████████████░   96.82 % 
-VS Code                  33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
-Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
+Codex Vscode             17 hrs 31 mins      ████████████████████████░   96.90 % 
+VS Code                  32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
+Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 🐱‍💻 Projects: 
-turtle_ai                18 hrs 4 mins       █████████████████████████   98.61 % 
-fundamentals-of-ai-engine12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
-g-p-688d149183708191a5e612 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+turtle_ai                17 hrs 47 mins      █████████████████████████   98.35 % 
+fundamentals-of-ai-engine15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+g-p-688d149183708191a5e612 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 💻 Operating System: 
-Mac                      18 hrs 6 mins       █████████████████████████   98.85 % 
-Linux                    12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Mac                      17 hrs 49 mins      █████████████████████████   98.58 % 
+Linux                    15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 4 mins (98.67%)
+⏱ AI Coding Time: 17 hrs 46 mins (98.28%)
 
-✍️ 2,620 lines written by AI, 43 lines written by hand (98.39% AI-written)
+✍️ 1,661 lines written by AI, 597 lines written by hand (73.56% AI-written)
 
-🔤 9,221,894 Input Tokens, 1,065,695 Output Tokens
+🔤 8,851,399 Input Tokens, 1,048,227 Output Tokens
 
-💵 $55.82 Estimated AI Cost This Week
+💵 $55.83 Estimated AI Cost This Week
 
-🧠 49 AI Sessions, 544 AI Prompts
+🧠 46 AI Sessions, 540 AI Prompts
 
-GPT                      2,628 lines         █████████████████████████   100.00 % 
+GPT                      1,669 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.39% of written lines came from AI
-📝 Concise Prompter — average 282 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 2.52% of changed lines were hand-edited
+🤖 AI-Driven — 73.56% of written lines came from AI
+📝 Concise Prompter — average 273 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 41.09% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -120,7 +120,7 @@ CSS                      4 repos             ███░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 08:10:44 UTC
+ Last Updated on 15/12/2026 14:21:05 UTC
 <!--END_SECTION:waka-->
 
 <!--
