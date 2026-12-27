@@ -20,9 +20,9 @@ I'm especially interested in Software Engineering opportunities and collaboratio
 
 ## Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C997%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C997%20hrs%2041%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-223%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-225%20hrs%2048%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.56%20million%20lines%20of%20code-blue?style=flat)
 
@@ -65,43 +65,45 @@ Sunday                   524 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Markdown                 5 hrs 24 mins       ███████████░░░░░░░░░░░░░░   42.35 % 
-Python                   3 hrs 16 mins       ██████░░░░░░░░░░░░░░░░░░░   25.70 % 
-Other                    2 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
-YAML                     1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-TOML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+Markdown                 4 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   34.38 % 
+Other                    4 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   31.46 % 
+Python                   3 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   23.29 % 
+YAML                     1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
+Text                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
 
 🔥 Editors: 
-Codex Vscode             12 hrs 40 mins      █████████████████████████   99.30 % 
-VS Code                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+Codex Vscode             14 hrs 24 mins      █████████████████████████   99.57 % 
+VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 
 🐱‍💻 Projects: 
-hrcodes                  10 hrs 46 mins      █████████████████████░░░░   84.40 % 
-cThink                   1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
-turtle_ai                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+hrcodes                  10 hrs 35 mins      ██████████████████░░░░░░░   73.14 % 
+cThink                   3 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   23.85 % 
+turtle_ai                26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
 
 💻 Operating System: 
-Mac                      12 hrs 45 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 41 mins (99.48%)
+⏱ AI Coding Time: 14 hrs 27 mins (99.92%)
 
-✍️ 3,182 lines written by AI, 1 lines written by hand (99.97% AI-written)
+✍️ 3,133 lines written by AI, 1 lines written by hand (99.97% AI-written)
 
-🔤 5,276,753 Input Tokens, 670,367 Output Tokens
+🔤 6,251,952 Input Tokens, 768,310 Output Tokens
 
-💵 $36.71 Estimated AI Cost This Week
+💵 $55.93 Estimated AI Cost This Week
 
-🧠 36 AI Sessions, 329 AI Prompts
+🧠 39 AI Sessions, 363 AI Prompts
 
-GPT                      3,193 lines         █████████████████████████   100.00 % 
+GPT                      3,210 lines         █████████████████████████   100.00 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.97% of written lines came from AI
-📝 Concise Prompter — average 370 characters per prompt
+📝 Concise Prompter — average 340 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
@@ -118,7 +120,7 @@ CSS                      4 repos             ███░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 23:56:18 UTC
+ Last Updated on 27/12/2026 22:38:01 UTC
 <!--END_SECTION:waka-->
 
 <!--
