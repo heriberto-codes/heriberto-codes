@@ -22,7 +22,7 @@ I'm especially interested in Software Engineering opportunities and collaboratio
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C000%20hrs%202%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-229%20hrs%2023%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-229%20hrs%2042%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.56%20million%20lines%20of%20code-blue?style=flat)
 
@@ -65,46 +65,46 @@ Sunday                   526 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/New_York
 
 💬 Programming Languages: 
-Other                    5 hrs 25 mins       █████████░░░░░░░░░░░░░░░░   37.25 % 
-Markdown                 5 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   36.73 % 
-Python                   2 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 % 
-CSS                      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
+Other                    5 hrs 43 mins       █████████████░░░░░░░░░░░░   51.79 % 
+Markdown                 2 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
+Python                   1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
+JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+CSS                      21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
 
 🔥 Editors: 
-Codex Vscode             14 hrs 30 mins      █████████████████████████   99.58 % 
-VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
-Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Codex Vscode             11 hrs              █████████████████████████   99.54 % 
+Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+VS Code                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🐱‍💻 Projects: 
-hrcodes                  7 hrs 5 mins        ████████████░░░░░░░░░░░░░   48.70 % 
-turtle_ai                4 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   27.61 % 
-cThink                   3 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
+turtle_ai                4 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   39.24 % 
+cThink                   3 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   31.23 % 
+hrcodes                  3 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   29.53 % 
 
 💻 Operating System: 
-Mac                      14 hrs 34 mins      █████████████████████████   100.00 % 
+Mac                      11 hrs 3 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 34 mins (99.96%)
+⏱ AI Coding Time: 11 hrs 3 mins (100.0%)
 
-✍️ 2,371 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,257 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,235,858 Input Tokens, 742,347 Output Tokens
+🔤 5,212,511 Input Tokens, 614,145 Output Tokens
 
-💵 $56.23 Estimated AI Cost This Week
+💵 $48.67 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 357 AI Prompts
+🧠 31 AI Sessions, 276 AI Prompts
 
-GPT                      2,449 lines         █████████████████████████   100.00 % 
+GPT                      2,335 lines         █████████████████████████   100.00 % 
 Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 312 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📝 Concise Prompter — average 281 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -120,7 +120,7 @@ CSS                      4 repos             ███░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 02:05:06 UTC
+ Last Updated on 29/12/2026 23:55:48 UTC
 <!--END_SECTION:waka-->
 
 <!--
